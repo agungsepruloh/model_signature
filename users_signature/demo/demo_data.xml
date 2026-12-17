@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Internal user with a signature: normal case -->
+        <record id="demo_user_signed" model="res.users">
+            <field name="name">Aria Wibowo</field>
+            <field name="login">demo_signer_aria</field>
+            <field name="email">aria.wibowo@example.com</field>
+            <field name="groups_id" eval="[(6, 0, [ref('base.group_user')])]"/>
+            <field name="digitized_signature">iVBORw0KGgoAAAANSUhEUgAAAKAAAAAwCAIAAAAZy+Y5AAAAaUlEQVR42u3RQQ0AAAgEIKPYv6Q2uLduUIGaqPkgDJZgwQhGMIIRjGDBggULFoxgBCMYwYIFCxYsGMEIRjCCESxYsGAEIxjBCEawYMGCBQtGMIIRjGAECxYsGMEIRjCCESxYsGDBgrkevNe8kH3HO/XqAAAAAElFTkSuQmCC</field>
+        </record>
+
+        <!-- Second internal user: different signature value -->
+        <record id="demo_user_manager" model="res.users">
+            <field name="name">Bima Santoso</field>
+            <field name="login">demo_approver_bima</field>
+            <field name="email">bima.santoso@example.com</field>
+            <field name="groups_id" eval="[(6, 0, [ref('base.group_user')])]"/>
+            <field name="digitized_signature">iVBORw0KGgoAAAANSUhEUgAAAKAAAAAwCAIAAAAZy+Y5AAAAbElEQVR42u3RMQEAAAgDIKPYv6RG0HMHVKDmoUl13pVgwYIFIxjBCEawYMGCBQtGMIIRjGDBggULFoxgBCMYwQgWLFiwYMEIRjCCESxYsGDBghGMYAQjWLBgwYIFIxjBCEYwggULFixYMOnBC974hlsiCuJXAAAAAElFTkSuQmCC</field>
+        </record>
+
+        <!-- Edge case: internal user without a signature -->
+        <record id="demo_user_unsigned" model="res.users">
+            <field name="name">Citra Lestari</field>
+            <field name="login">demo_newuser_citra</field>
+            <field name="email">citra.lestari@example.com</field>
+            <field name="groups_id" eval="[(6, 0, [ref('base.group_user')])]"/>
+        </record>
+
+        <!-- Second branch: portal user carries a signature -->
+        <record id="demo_user_portal" model="res.users">
+            <field name="name">Dewi Portal Signer</field>
+            <field name="login">demo_portal_dewi</field>
+            <field name="email">dewi.portal@example.com</field>
+            <field name="groups_id" eval="[(6, 0, [ref('base.group_portal')])]"/>
+            <field name="digitized_signature">iVBORw0KGgoAAAANSUhEUgAAAKAAAAAwCAIAAAAZy+Y5AAAAaUlEQVR42u3RQQ0AAAgEIKPYv6Q2uLduUIGaqPkgDJZgwQhGMIIRjGDBggULFoxgBCMYwYIFCxYsGMEIRjCCESxYsGAEIxjBCEawYMGCBQtGMIIRjGAECxYsGMEIRjCCESxYsGDBgrkevNe8kH3HO/XqAAAAAElFTkSuQmCC</field>
+        </record>
+    </data>
+</odoo>

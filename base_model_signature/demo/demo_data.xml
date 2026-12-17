@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- model.signature is an abstract mixin; inheriting modules attach signatures to their own records. This subsidiary is the second company those demos sign. -->
+        <record id="demo_company_signature_subsidiary" model="res.company">
+            <field name="name">Signature Demo Subsidiary</field>
+        </record>
+    </data>
+</odoo>
