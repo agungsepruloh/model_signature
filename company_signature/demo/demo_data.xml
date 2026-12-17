@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Main company carries a signature in the normal case -->
+        <record id="base.main_company" model="res.company">
+            <field name="digitized_signature">iVBORw0KGgoAAAANSUhEUgAAAKAAAAAwCAIAAAAZy+Y5AAAAaUlEQVR42u3RQQ0AAAgEIKPYv6Q2uLduUIGaqPkgDJZgwQhGMIIRjGDBggULFoxgBCMYwYIFCxYsGMEIRjCCESxYsGAEIxjBCEawYMGCBQtGMIIRjGAECxYsGMEIRjCCESxYsGDBgrkevNe8kH3HO/XqAAAAAElFTkSuQmCC</field>
+        </record>
+
+        <!-- Subsidiary from the base demo has a different signature: per-company values -->
+        <record id="base_model_signature.demo_company_signature_subsidiary" model="res.company">
+            <field name="digitized_signature">iVBORw0KGgoAAAANSUhEUgAAAKAAAAAwCAIAAAAZy+Y5AAAAbElEQVR42u3RMQEAAAgDIKPYv6RG0HMHVKDmoUl13pVgwYIFIxjBCEawYMGCBQtGMIIRjGDBggULFoxgBCMYwQgWLFiwYMEIRjCCESxYsGDBghGMYAQjWLBgwYIFIxjBCEYwggULFixYMOnBC974hlsiCuJXAAAAAElFTkSuQmCC</field>
+        </record>
+
+        <!-- Edge case: company created without any signature -->
+        <record id="demo_company_blank" model="res.company">
+            <field name="name">Signature Demo Blank Co</field>
+        </record>
+    </data>
+</odoo>

@@ -30,7 +30,9 @@
     ],
 
     # only loaded in demonstration mode
-    'demo': [],
+    'demo': [
+        'demo/demo_data.xml',
+    ],
 
     'images': ['static/description/banner.gif'],
     'application': True,
