@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- model.signature is an abstract mixin; inheriting modules attach signatures to their own records. This subsidiary is the second company those demos sign. -->
+        <record id="demo_company_signature_subsidiary" model="res.company">
+            <field name="name">Signature Demo Subsidiary</field>
+        </record>
+
+        <!-- Edge case: an archived company stays out of the company switcher -->
+        <record id="demo_company_signature_archived" model="res.company">
+            <field name="name">Signature Demo Archived Co</field>
+            <field name="active" eval="False"/>
+        </record>
+    </data>
+</odoo>
