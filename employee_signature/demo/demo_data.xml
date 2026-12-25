@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Normal case: active employee with a signature -->
+        <record id="demo_employee_signed" model="hr.employee">
+            <field name="name">Aria Wibowo</field>
+            <field name="job_title">Field Technician</field>
+            <field name="work_email">aria.wibowo@example.com</field>
+            <field name="digitized_signature">iVBORw0KGgoAAAANSUhEUgAAAKAAAAAwCAIAAAAZy+Y5AAAAaUlEQVR42u3RQQ0AAAgEIKPYv6Q2uLduUIGaqPkgDJZgwQhGMIIRjGDBggULFoxgBCMYwYIFCxYsGMEIRjCCESxYsGAEIxjBCEawYMGCBQtGMIIRjGAECxYsGMEIRjCCESxYsGDBgrkevNe8kH3HO/XqAAAAAElFTkSuQmCC</field>
+        </record>
+
+        <!-- Second active signer: different signature on another employee -->
+        <record id="demo_employee_manager" model="hr.employee">
+            <field name="name">Bima Santoso</field>
+            <field name="job_title">Operations Manager</field>
+            <field name="work_email">bima.santoso@example.com</field>
+            <field name="digitized_signature">iVBORw0KGgoAAAANSUhEUgAAAKAAAAAwCAIAAAAZy+Y5AAAAbElEQVR42u3RMQEAAAgDIKPYv6RG0HMHVKDmoUl13pVgwYIFIxjBCEawYMGCBQtGMIIRjGDBggULFoxgBCMYwQgWLFiwYMEIRjCCESxYsGDBghGMYAQjWLBgwYIFIxjBCEYwggULFixYMOnBC974hlsiCuJXAAAAAElFTkSuQmCC</field>
+        </record>
+
+        <!-- Edge case: active employee without a signature yet -->
+        <record id="demo_employee_unsigned" model="hr.employee">
+            <field name="name">Citra Lestari</field>
+            <field name="job_title">Office Administrator</field>
+            <field name="work_email">citra.lestari@example.com</field>
+        </record>
+
+        <!-- Second branch: archived employee keeps a stored signature -->
+        <record id="demo_employee_archived" model="hr.employee">
+            <field name="name">Dedi Kurniawan</field>
+            <field name="job_title">Former Contractor</field>
+            <field name="active" eval="False"/>
+            <field name="digitized_signature">iVBORw0KGgoAAAANSUhEUgAAAKAAAAAwCAIAAAAZy+Y5AAAAaUlEQVR42u3RQQ0AAAgEIKPYv6Q2uLduUIGaqPkgDJZgwQhGMIIRjGDBggULFoxgBCMYwYIFCxYsGMEIRjCCESxYsGAEIxjBCEawYMGCBQtGMIIRjGAECxYsGMEIRjCCESxYsGDBgrkevNe8kH3HO/XqAAAAAElFTkSuQmCC</field>
+        </record>
+    </data>
+</odoo>
