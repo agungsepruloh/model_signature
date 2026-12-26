@@ -10,7 +10,6 @@
     """,
 
     'author': "Agung Sepruloh",
-    'website': "https://github.com/agungsepruloh",
     'maintainers': ['agungsepruloh'],
     'license': 'AGPL-3',
 
@@ -32,7 +31,7 @@
     'images': ['static/description/banner.gif'],
     'application': True,
     'installable': True,
-    'price': 0.00,
+    'price': 0.0,
     'currency': 'USD',
 }
 
